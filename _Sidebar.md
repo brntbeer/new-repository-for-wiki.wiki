@@ -1,0 +1,3 @@
+- https://guides.github.com
+- http://opensource.guide
+- https://youtube.com/githubguides
